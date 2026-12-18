@@ -38,7 +38,9 @@
 
 After the 15-day free trial, purchase a license key to continue using billing and purchase features. All your data remains safe and viewable even after trial ends.
 
-**Contact for license:** DaniyalTech
+**Buy a GallaPro license from DaniyalTech**
+
+For pricing and activation, [message us on WhatsApp](https://wa.me/917838356482?text=Hello%20DaniyalTech%2C%20I%20want%20to%20purchase%20a%20GallaPro%20software%20license.%20Please%20share%20pricing%20and%20activation%20details.), call [+91 7838356482](tel:+917838356482) or email [nadeemsify@gmail.com](mailto:nadeemsify@gmail.com).
 
 ---
 
