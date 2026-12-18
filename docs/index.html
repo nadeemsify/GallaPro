@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GallaPro — Free Billing & Inventory Software for Shops | Download</title>
+<meta name="description" content="GallaPro is a free POS billing and inventory management software for retail shops, mobile repair stores, grocery, hypermarkets. 15-day free trial. Download now.">
+<meta name="keywords" content="POS software, billing software, inventory management, stock management, retail software, shop billing, barcode billing, GST billing software, free billing software, dukaan software, shop management, mobile repair software, hypermarket POS, grocery billing, point of sale, GallaPro, DaniyalTech">
+<meta name="author" content="DaniyalTech">
+<meta property="og:title" content="GallaPro — Free Billing & Inventory Software">
+<meta property="og:description" content="Barcode billing, live inventory, GST reports, P&L — all in one beautiful app. 15-day free trial.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nadeemsify.github.io/GallaPro/">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--pri:#6C3AED;--pri2:#8B5CF6;--bg:#0A0A1A;--card:#12122A;--glass:rgba(255,255,255,.06);--glow:rgba(108,58,237,.4);--text:#E8E8F0;--muted:#9898B0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+a{color:var(--pri2);text-decoration:none}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 20px}
+.hero::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,var(--glow) 0%,transparent 70%);opacity:.4;pointer-events:none}
+.hero-inner{position:relative;max-width:800px}
+.badge{display:inline-flex;align-items:center;gap:6px;background:var(--glass);border:1px solid rgba(108,58,237,.3);border-radius:100px;padding:6px 16px;font-size:13px;color:var(--pri2);margin-bottom:24px;backdrop-filter:blur(10px)}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:#34D399;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:900;line-height:1.1;margin-bottom:16px;background:linear-gradient(135deg,#fff 30%,var(--pri2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sub{font-size:clamp(1rem,2.5vw,1.25rem);color:var(--muted);max-width:600px;margin:0 auto 36px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-size:17px;font-weight:700;padding:16px 36px;border-radius:14px;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 30px var(--glow)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 8px 40px var(--glow)}
+.cta svg{width:22px;height:22px}
+.trial-note{margin-top:14px;font-size:13px;color:var(--muted)}
+.stats{display:flex;justify-content:center;gap:40px;margin-top:48px;flex-wrap:wrap}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.8rem;font-weight:800;background:linear-gradient(135deg,#fff,var(--pri2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.features{padding:80px 20px;max-width:1100px;margin:0 auto}
+.features h2{text-align:center;font-size:2rem;font-weight:800;margin-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feat{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:28px;transition:border-color .3s,transform .3s}
+.feat:hover{border-color:rgba(108,58,237,.3);transform:translateY(-4px)}
+.feat-ico{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
+.feat h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.feat p{font-size:14px;color:var(--muted);line-height:1.5}
+.types{padding:60px 20px;text-align:center}
+.types h2{font-size:2rem;font-weight:800;margin-bottom:12px}
+.types .sub2{color:var(--muted);margin-bottom:32px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:800px;margin:0 auto}
+.tag{background:var(--glass);border:1px solid rgba(255,255,255,.08);border-radius:100px;padding:8px 18px;font-size:13px;font-weight:500;backdrop-filter:blur(6px);transition:border-color .3s}
+.tag:hover{border-color:rgba(108,58,237,.4)}
+.steps{padding:80px 20px;max-width:800px;margin:0 auto}
+.steps h2{text-align:center;font-size:2rem;font-weight:800;margin-bottom:48px}
+.step{display:flex;gap:20px;margin-bottom:32px;align-items:flex-start}
+.step-num{width:44px;height:44px;min-width:44px;border-radius:12px;background:linear-gradient(135deg,var(--pri),var(--pri2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+.step h3{font-weight:700;margin-bottom:4px}
+.step p{font-size:14px;color:var(--muted)}
+.bottom-cta{text-align:center;padding:80px 20px;background:linear-gradient(180deg,transparent,rgba(108,58,237,.08))}
+.bottom-cta h2{font-size:2rem;font-weight:800;margin-bottom:12px}
+.bottom-cta .sub{margin-bottom:28px}
+footer{text-align:center;padding:32px 20px;border-top:1px solid rgba(255,255,255,.06);font-size:13px;color:var(--muted)}
+@media(max-width:600px){.stats{gap:24px}.stat b{font-size:1.4rem}.step{flex-direction:column;align-items:center;text-align:center}}
+</style>
+</head>
+<body>
+<section class="hero"><div class="hero-inner">
+<div class="badge"><span class="dot"></span> Free 15-Day Trial</div>
+<h1>Run your shop,<br>the smart way.</h1>
+<p class="sub">Barcode billing, live inventory, GST reports, profit & loss — all in one beautiful desktop app. Works fully offline.</p>
+<a class="cta" href="https://github.com/nadeemsify/GallaPro/releases/latest" target="_blank">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+Download GallaPro</a>
+<p class="trial-note">Windows 10/11 · 100 MB · No credit card required</p>
+<div class="stats">
+<div class="stat"><b>14+</b><span>Business Types</span></div>
+<div class="stat"><b>4</b><span>Premium Themes</span></div>
+<div class="stat"><b>100%</b><span>Offline Ready</span></div>
+<div class="stat"><b>₹0</b><span>To Start</span></div>
+</div></div></section>
+<section class="features"><h2>Everything your shop needs</h2><div class="grid">
+<div class="feat"><div class="feat-ico" style="background:rgba(99,102,241,.15);color:#818CF8">🏷️</div><h3>Barcode Billing</h3><p>Scan products, generate bills instantly. Thermal receipt printing with your shop details and GST info.</p></div>
+<div class="feat"><div class="feat-ico" style="background:rgba(52,211,153,.15);color:#34D399">📦</div><h3>Live Inventory</h3><p>Real-time stock tracking. Mark items as dead, faulty, at technician, or for supplier return.</p></div>
+<div class="feat"><div class="feat-ico" style="background:rgba(251,191,36,.15);color:#FBBF24">📊</div><h3>Profit & Loss Reports</h3><p>Complete P&L with write-offs, clearance loss, supplier credits. Know exactly how your business is performing.</p></div>
+<div class="feat"><div class="feat-ico" style="background:rgba(244,114,182,.15);color:#F472B6">👤</div><h3>Customer Ledger</h3><p>Track credit customers, payment history, outstanding balances. Send payment reminders via WhatsApp.</p></div>
+<div class="feat"><div class="feat-ico" style="background:rgba(96,165,250,.15);color:#60A5FA">📱</div><h3>UPI QR Payments</h3><p>Accept digital payments via UPI QR code. Auto-generated payment QR on every bill.</p></div>
+<div class="feat"><div class="feat-ico" style="background:rgba(167,139,250,.15);color:#A78BFA">🖥️</div><h3>Multi-Counter Support</h3><p>Connect multiple billing counters over Wi-Fi or LAN. Synced inventory across all counters.</p></div>
+<div class="feat"><div class="feat-ico" style="background:rgba(248,113,113,.15);color:#F87171">📋</div><h3>GST Reports</h3><p>Auto-generated GSTR-ready tax reports. HSN-wise summary, tax breakup, and export to Excel/CSV.</p></div>
+<div class="feat"><div class="feat-ico" style="background:rgba(45,212,191,.15);color:#2DD4BF">🎨</div><h3>Beautiful Themes</h3><p>Choose from Aurora, Ocean, Emerald, or Luxe — premium glassmorphism design.</p></div>
+</div></section>
+<section class="types"><h2>Built for every type of shop</h2>
+<p class="sub2">Choose your business type and GallaPro configures itself — categories, units, tax rates, everything.</p>
+<div class="tags">
+<span class="tag">🏪 General Store</span><span class="tag">📱 Mobile Repair</span><span class="tag">🛒 Grocery</span><span class="tag">🏬 Hypermarket</span><span class="tag">👔 Clothing & Fashion</span><span class="tag">💻 Electronics</span><span class="tag">🍽️ Crockery</span><span class="tag">✏️ Stationery</span><span class="tag">🔧 Hardware & Tools</span><span class="tag">👟 Footwear</span><span class="tag">💄 Cosmetics</span><span class="tag">⚽ Sports & Fitness</span><span class="tag">🧸 Toys & Games</span><span class="tag">🚗 Auto Parts</span>
+</div></section>
+<section class="steps"><h2>Up and running in 3 minutes</h2>
+<div class="step"><div class="step-num">1</div><div><h3>Download & Install</h3><p>Download the installer (100 MB), run it, and choose your install location.</p></div></div>
+<div class="step"><div class="step-num">2</div><div><h3>Set Up Your Store</h3><p>Enter your shop name, choose your business type, set an owner PIN.</p></div></div>
+<div class="step"><div class="step-num">3</div><div><h3>Start Billing</h3><p>Add products, scan barcodes, create bills. 15-day free trial — no limits.</p></div></div>
+</section>
+<section class="bottom-cta">
+<h2>Start your free trial today</h2>
+<p class="sub">No sign-up, no credit card. All your data stays safe on your computer.</p>
+<a class="cta" href="https://github.com/nadeemsify/GallaPro/releases/latest" target="_blank">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+Download GallaPro — Free</a>
+<p class="trial-note">v1.13.0 · Windows 10/11 (64-bit) · ~100 MB</p>
+<p style="margin-top:20px;font-size:14px;color:#A78BFA">For license key: <a href="mailto:nadeemsify@gmail.com" style="color:#8B5CF6;font-weight:600">nadeemsify@gmail.com</a></p>
+</section>
+<footer><p>GallaPro by DaniyalTech © 2026 — All rights reserved</p></footer>
+</body></html>
