@@ -40,7 +40,15 @@ After the 15-day free trial, purchase a license key to continue using billing an
 
 **Buy a GallaPro license from DaniyalTech**
 
-For pricing and activation, [message us on WhatsApp](https://wa.me/917838356482?text=Hello%20DaniyalTech%2C%20I%20want%20to%20purchase%20a%20GallaPro%20software%20license.%20Please%20share%20pricing%20and%20activation%20details.), call [+91 7838356482](tel:+917838356482) or email [nadeemsify@gmail.com](mailto:nadeemsify@gmail.com).
+Choose a one-time purchase for ₹7,999 or a subscription at ₹199 per month + GST.
+
+| Subscription | Total per period |
+| --- | ---: |
+| Quarterly | ₹597 + GST |
+| 6 months | ₹1,194 + GST |
+| Yearly | ₹2,388 + GST |
+
+For purchase and activation, [message us on WhatsApp](https://wa.me/917838356482?text=Hello%20DaniyalTech%2C%20I%20want%20to%20purchase%20a%20GallaPro%20software%20license.%20Please%20share%20pricing%20and%20activation%20details.), call **+91 7838356482** ([open call button](https://nadeemsify.github.io/GallaPro/#license)) or email [nadeemsify@gmail.com](mailto:nadeemsify@gmail.com).
 
 ---
 
