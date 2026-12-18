@@ -1,6 +1,6 @@
 # GallaPro — Stock, Inventory & Billing Software
 
-**Free POS (Point of Sale) software for Windows** — built for Indian retail shops, mobile repair stores, hypermarkets, and 14+ business types.
+**Windows billing software with a 15-day free trial** — built for Indian retail shops, mobile repair stores, hypermarkets, and 14+ business types.
 
 ---
 
@@ -19,7 +19,9 @@
 
 ## Download
 
-**[Download GallaPro Setup (Windows)](https://github.com/nadeemsify/GallaPro/releases/latest)**
+[Visit the GallaPro website](https://nadeemsify.github.io/GallaPro/)
+
+**[Download GallaPro Setup (Windows)](https://github.com/nadeemsify/GallaPro/releases/download/v1.13.0/GallaPro-Setup.exe)**
 
 - Free 15-day trial — no credit card needed
 - Windows 10/11 (64-bit)
@@ -27,7 +29,7 @@
 
 ## How to Install
 
-1. Download GallaPro Setup.exe from [Releases](https://github.com/nadeemsify/GallaPro/releases)
+1. Download GallaPro-Setup.exe from [Releases](https://github.com/nadeemsify/GallaPro/releases)
 2. Run the installer — choose your install location
 3. Launch GallaPro — set up your store name, type, and owner PIN
 4. Start billing!
